@@ -4,11 +4,11 @@ const hobbies = {
     name: "자동차·레이싱",
     movies: [
       "Ford v Ferrari",
+      "F1: the movie",
       "Rush",
-      "Gran Turismo",
-      "F1"
+      "Gran Turismo"
     ],
-    book: "자동차 모터스포츠 레이싱"
+    book: "자동차 모터스포츠 레이싱 공기역학"
   },
   game: {
     name: "게임",
