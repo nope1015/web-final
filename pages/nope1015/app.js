@@ -5,7 +5,7 @@ const hobbies = {
     movies: [
       "Ford v Ferrari",
       "F1: the movie",
-      "Rush",
+      "Fast & Furious",
       "Gran Turismo"
     ],
     book: "자동차 모터스포츠 레이싱 공기역학"
