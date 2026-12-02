@@ -6,7 +6,6 @@ const hobbies = {
       "Ford v Ferrari",
       "Rush",
       "Gran Turismo",
-      "Cars",
       "F1"
     ],
     book: "자동차 모터스포츠 레이싱"
