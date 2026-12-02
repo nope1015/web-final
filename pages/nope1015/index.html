@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HOBBY MOVIE</title>
+  <link rel="stylesheet" href="../../common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="hobby-main">
+    <section class="intro">
+      <p class="eyebrow">YOUR HOBBY, YOUR MOVIE</p>
+      <h1>취미로 찾는 나만의 영화</h1>
+      <p>좋아하는 취미를 선택하면 어울리는 영화와 관련 영상을 추천해 드립니다.</p>
+    </section>
+
+    <section class="hobby-section">
+      <h2>어떤 취미를 좋아하나요?</h2>
+      <div class="hobby-buttons">
+        <button class="hobby-button active" data-hobby="car">자동차·레이싱</button>
+        <button class="hobby-button" data-hobby="game">게임</button>
+        <button class="hobby-button" data-hobby="travel">여행</button>
+        <button class="hobby-button" data-hobby="music">음악</button>
+      </div>
+    </section>
+
+    <section class="recommend-section">
+      <h2 id="recommend-title">자동차·레이싱을 좋아한다면</h2>
+      <div id="result" class="movie-grid"></div>
+    </section>
+
+    <section class="video-section">
+      <h2>취미 관련 도서</h2>
+      <div id="videos" class="video-grid"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <p>자료 출처: TMDB, kakao developers</p>
+  </footer>
+
+  <script src="../../config.js"></script>
+  <script src="keys.js"></script>
+  <script src="../../common.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

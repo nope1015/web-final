@@ -1,0 +1,248 @@
+.hobby-main {
+  width: min(1100px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 42px 0 64px;
+}
+
+.intro {
+  padding: 38px 28px;
+  margin-bottom: 36px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--surface), #202b40);
+}
+
+.eyebrow {
+  color: #8db8ff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.intro h1 {
+  margin: 12px 0;
+  font-size: clamp(27px, 5vw, 42px);
+}
+
+.intro p:last-child {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.hobby-section,
+.recommend-section,
+.video-section {
+  margin-top: 34px;
+}
+
+.hobby-section h2,
+.recommend-section h2,
+.video-section h2 {
+  margin-bottom: 16px;
+  font-size: 22px;
+}
+
+.hobby-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.hobby-button {
+  min-height: 54px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.hobby-button.active {
+  border-color: #79aaff;
+  background: #243b60;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.movie-card {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.movie-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  background: #202633;
+}
+
+.movie-info {
+  padding: 14px;
+}
+
+.movie-info h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.movie-info p {
+  margin: 6px 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.movie-info .rating {
+  color: #ffc96b;
+  font-weight: 700;
+}
+
+.movie-info .overview {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.video-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: inherit;
+  text-decoration: none;
+}
+
+.video-thumb {
+  display: grid;
+  flex: 0 0 76px;
+  aspect-ratio: 16 / 9;
+  place-items: center;
+  border-radius: 8px;
+  background: #263b5b;
+  color: white;
+}
+
+.video-card h3 {
+  overflow-wrap: anywhere;
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+.video-card p,
+.empty-text {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .hobby-buttons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .movie-info {
+    padding: 10px;
+  }
+
+  .movie-info h3 {
+    font-size: 15px;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 360px) {
+  .hobby-main {
+    width: calc(100% - 20px);
+  }
+
+  .intro {
+    padding: 25px 16px;
+  }
+
+  .movie-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.book-card {
+  display: flex;
+  gap: 16px;
+  padding: 14px;
+  margin-bottom: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.book-card img,
+.book-fallback {
+  width: 110px;
+  min-width: 110px;
+  height: 155px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.book-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--line);
+}
+
+.book-info {
+  min-width: 0;
+}
+
+.book-info h3 {
+  margin-top: 0;
+}
+
+.book-info p {
+  overflow-wrap: anywhere;
+}
+
+.book-info a {
+  color: var(--accent);
+}
+
+@media (max-width: 500px) {
+  .book-card {
+    gap: 10px;
+  }
+
+  .book-card img,
+  .book-fallback {
+    width: 85px;
+    min-width: 85px;
+    height: 125px;
+  }
+}
+

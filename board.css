@@ -49,3 +49,56 @@
   font-size: 0.85rem;
   font-weight: 700;
 }
+
+.board-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.board-tools input,
+.board-tools select,
+.board-tools button {
+  padding: 7px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--surface);
+  color: inherit;
+}
+
+.poster {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.poster-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 2 / 3;
+  background: var(--line);
+  font-size: 2rem;
+}
+
+.like-button {
+  margin: 0 10px 8px;
+  border: none;
+  background: transparent;
+  color: #e74c3c;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+@media (max-width: 500px) {
+  .board-tools input {
+    width: 100%;
+  }
+
+  .board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
